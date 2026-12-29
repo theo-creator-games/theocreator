@@ -2,4 +2,4 @@
 
 O site com os jogos criados pelo Théo.
 
-**▶ Abrir:** https://r4fn.github.io/theocreator/
+**▶ Abrir:** https://theo-creator-games.github.io/theocreator/
